@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Smith Gbolahan Olatoye about IT support and customer support roles.">
+  <title>Contact | Smith Gbolahan Olatoye</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <p class="brand">Smith Gbolahan Olatoye</p>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Experience</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" class="btn btn-outline" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Contact me</h1>
+    <p>Send a message about an IT support or customer support role. I am open to remote, hybrid or on-site work.</p>
+
+    <section aria-labelledby="form-title">
+      <h2 id="form-title" class="visually-hidden">Contact form</h2>
+      <form id="contact-form" class="form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+          <span id="name-error" class="error" role="alert"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+          <span id="email-error" class="error" role="alert"></span>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
+          <span id="message-error" class="error" role="alert"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p id="form-status" class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Smith Gbolahan Olatoye | Matric No: LCU/PG/0013341</p>
+    </div>
+  </footer>
+</body>
+</html>
